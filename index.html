@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-gradient"></div>
+
+  <div class="container">
+    <div class="app">
+      <header class="app-header">
+        <h1>My Tasks</h1>
+        <p class="subtitle">Stay organized, stay productive</p>
+      </header>
+
+      <form id="todo-form" class="add-task-form">
+        <div class="input-wrapper">
+          <input
+            id="todo-input"
+            type="text"
+            placeholder="What needs to be done?"
+            autocomplete="off"
+          />
+          <button type="submit" class="add-btn">
+            <span>Add Task</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="filter-controls">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="active">Active</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <div class="todo-container">
+        <ul id="todo-list" class="todo-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
